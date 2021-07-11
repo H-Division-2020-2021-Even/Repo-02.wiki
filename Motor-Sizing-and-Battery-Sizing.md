@@ -18,6 +18,7 @@ total torque=torque*FOS
             =2.382×1.5
             =3.573N-cm
 |S no|components|rating|quantity|total rating|
+|----|----------|------|---------|-----------|
 |1|servo motor|6.6V,650mA|2|1300mA|
 |2|IR Sensor|5V,5mA|1|5mA|
 |3|arduino|5V,100mA|1|100mA|
