@@ -1,4 +1,4 @@
-## Motor Sizing and Battery Sizing
+## Motor Sizing 
 
 The mass of Dispensing Plate = density × volume;
 
