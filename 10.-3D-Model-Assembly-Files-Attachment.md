@@ -1,1 +1,0 @@
-[3D Model Assembly.zip](https://github.com/H-Division-2020-2021-Even/Repo-02/blob/main/PILLS%20AT%20FINGERTIPS.zip)
